@@ -1,5 +1,5 @@
 export CLIENT_COMMIT=f199e81d97981428c32affa4cc45849ff0f68f0f
 export FFZ_VERSION=5.1.33
-export ADDONS_COMMIT=6bcbb8a55f188b651692fdd87a4ea3aa158351ee
+export ADDONS_COMMIT=e1117cf26533609f10ba11f3e6b70bd830e7655e
 export FFZ_BUILD=1
-export LATEST_MESSAGE="Show growth points in Lasqamon profile cards"
+export LATEST_MESSAGE="Show Lasqamon fatigue and activity restrictions"
