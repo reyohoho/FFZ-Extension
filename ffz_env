@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=414a63bdce7c03a0491cb8f55c2f10b86ab7b71d
-export FFZ_VERSION=5.1.32
-export ADDONS_COMMIT=fa3725e888384e6cce9290fd1492aa0e2d6dc89b
+export CLIENT_COMMIT=f199e81d97981428c32affa4cc45849ff0f68f0f
+export FFZ_VERSION=5.1.33
+export ADDONS_COMMIT=6bcbb8a55f188b651692fdd87a4ea3aa158351ee
 export FFZ_BUILD=1
-export LATEST_MESSAGE="Scrollable Lasqamon profiles with health, mana, duel stats and timers"
+export LATEST_MESSAGE="Show growth points in Lasqamon profile cards"
