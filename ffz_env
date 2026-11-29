@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=f199e81d97981428c32affa4cc45849ff0f68f0f
-export FFZ_VERSION=5.1.33
-export ADDONS_COMMIT=e1117cf26533609f10ba11f3e6b70bd830e7655e
+export CLIENT_COMMIT=96833ac34c0c1a06efc442715c7aaa9691fa4f7a
+export FFZ_VERSION=5.1.34
+export ADDONS_COMMIT=3d762704ad80f172ed94bce599b88777ddab19ba
 export FFZ_BUILD=1
-export LATEST_MESSAGE="Show Lasqamon fatigue and activity restrictions"
+export LATEST_MESSAGE="Match Lasqamon badges and hover profiles by Twitch ID"
