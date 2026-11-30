@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=a14070a3c00e2c09309566b0862df091967ea067
-export FFZ_VERSION=5.1.37
-export ADDONS_COMMIT=2c712dfc016ec884ad095021d427895738b916f8
+export CLIENT_COMMIT=b224f29d6d0dfdc838784bfd80a8be71d9af64a3
+export FFZ_VERSION=5.1.38
+export ADDONS_COMMIT=83aeaab5bba1ca34a7b851c64ddfefe283ab6eb6
 export FFZ_BUILD=1
-export LATEST_MESSAGE="Preserve NASRAL avatars and viewer counts across refreshes"
+export LATEST_MESSAGE="Load NASRAL Kick avatars and viewer counts from Eventlab"
