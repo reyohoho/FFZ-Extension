@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=50d21384a013a11d95fb84581cd2b925b45dc4d3
-export FFZ_VERSION=5.1.35
-export ADDONS_COMMIT=a0bd0822254a105c78b8c3c437cd7c160eb14d34
+export CLIENT_COMMIT=0f050422ed5f34e5cf55f0ce7c57f6d7b002d735
+export FFZ_VERSION=5.1.36
+export ADDONS_COMMIT=b1b4ab4d421b7d496ba13e43e3d97cf197b72b1b
 export FFZ_BUILD=1
-export LATEST_MESSAGE="Add NASRAL 2026 participants with Kick avatars, viewers and multistream links"
+export LATEST_MESSAGE="Fix NASRAL startup and keep multistream available while loading"
