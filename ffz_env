@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=0f050422ed5f34e5cf55f0ce7c57f6d7b002d735
-export FFZ_VERSION=5.1.36
-export ADDONS_COMMIT=b1b4ab4d421b7d496ba13e43e3d97cf197b72b1b
+export CLIENT_COMMIT=a14070a3c00e2c09309566b0862df091967ea067
+export FFZ_VERSION=5.1.37
+export ADDONS_COMMIT=2c712dfc016ec884ad095021d427895738b916f8
 export FFZ_BUILD=1
-export LATEST_MESSAGE="Fix NASRAL startup and keep multistream available while loading"
+export LATEST_MESSAGE="Preserve NASRAL avatars and viewer counts across refreshes"
