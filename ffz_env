@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=b224f29d6d0dfdc838784bfd80a8be71d9af64a3
-export FFZ_VERSION=5.1.38
+export CLIENT_COMMIT=0e5dfa12e2bf16dd17972bcbd58a0885e04092d6
+export FFZ_VERSION=5.1.39
 export ADDONS_COMMIT=83aeaab5bba1ca34a7b851c64ddfefe283ab6eb6
-export FFZ_BUILD=1
-export LATEST_MESSAGE="Load NASRAL Kick avatars and viewer counts from Eventlab"
+export FFZ_BUILD=0
+export LATEST_MESSAGE="Disable highlight sound by default"
