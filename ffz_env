@@ -1,5 +1,5 @@
 export CLIENT_COMMIT=0e5dfa12e2bf16dd17972bcbd58a0885e04092d6
 export FFZ_VERSION=5.1.39
-export ADDONS_COMMIT=1336f5f1ab43282468d6b1b269375d41a30717c3
-export FFZ_BUILD=1
-export LATEST_MESSAGE="Retire NASRAL sidebar after the event deadline"
+export ADDONS_COMMIT=866b852fa499bbefd023f4e2c8ee4bd3ab1814f2
+export FFZ_BUILD=2
+export LATEST_MESSAGE="Prevent repeated emote proxying and preserve paint URLs"
