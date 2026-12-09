@@ -18,7 +18,9 @@ source ffz_env
 # (mtimes become equal after `fs.copyFileSync`, so the sort is unstable).
 rm -rf client/dist
 rm -rf addons/dist
-rm -rf dist
+# Keep versioned release archives while regenerating unpacked build outputs.
+mkdir -p dist/releases
+find dist -mindepth 1 -maxdepth 1 ! -name releases -exec rm -rf {} +
 
 # Build the main client
 cd client
@@ -66,11 +68,11 @@ fi
 
 RELEASE_DIR="dist/releases"
 mkdir -p "$RELEASE_DIR"
-rm -f "$RELEASE_DIR"/*.zip
 
 CHROME_ZIP="ffz-chrome-v${VERSION}.zip"
 FIREFOX_ZIP="ffz-firefox-v${VERSION}.zip"
 SOURCE_ZIP="ffz-source-v${VERSION}.zip"
+rm -f "${RELEASE_DIR}/${CHROME_ZIP}" "${RELEASE_DIR}/${FIREFOX_ZIP}" "${RELEASE_DIR}/${SOURCE_ZIP}"
 
 (cd dist/chrome  && zip -r -9 -X "../releases/${CHROME_ZIP}"  .)
 (cd dist/firefox && zip -r -9 -X "../releases/${FIREFOX_ZIP}" .)

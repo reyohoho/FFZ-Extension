@@ -13,3 +13,6 @@ ffz_env
 
 # Files for the web store itself and not update concerns
 media/
+
+# Local store publication notes
+CHROMEWEBSTORE.md
