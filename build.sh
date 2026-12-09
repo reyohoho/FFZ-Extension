@@ -18,9 +18,7 @@ source ffz_env
 # (mtimes become equal after `fs.copyFileSync`, so the sort is unstable).
 rm -rf client/dist
 rm -rf addons/dist
-# Keep versioned release archives while regenerating unpacked build outputs.
-mkdir -p dist/releases
-find dist -mindepth 1 -maxdepth 1 ! -name releases -exec rm -rf {} +
+rm -rf dist
 
 # Build the main client
 cd client
