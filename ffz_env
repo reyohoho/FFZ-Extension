@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=3d828c79fb51551a6e93dd14736d508bad749607
+export CLIENT_COMMIT=3ed42d008e76ad98eee24b8c51eae9d5f484c0d0
 export FFZ_VERSION=5.1.39
 export ADDONS_COMMIT=866b852fa499bbefd023f4e2c8ee4bd3ab1814f2
-export FFZ_BUILD=3
-export LATEST_MESSAGE="Avoid chat cleanup crashes when the message container is missing"
+export FFZ_BUILD=4
+export LATEST_MESSAGE="Fix VOD Worker startup with AdGuard Extra"
