@@ -1,5 +1,5 @@
 export CLIENT_COMMIT=3ed42d008e76ad98eee24b8c51eae9d5f484c0d0
 export FFZ_VERSION=5.1.39
-export ADDONS_COMMIT=866b852fa499bbefd023f4e2c8ee4bd3ab1814f2
-export FFZ_BUILD=4
-export LATEST_MESSAGE="Fix VOD Worker startup with AdGuard Extra"
+export ADDONS_COMMIT=ac4fbdc2cb9bdf0e31c58f237fabf938256d2446
+export FFZ_BUILD=5
+export LATEST_MESSAGE="Add viewer-card message history and authorized Twitch log pagination"
