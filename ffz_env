@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=44b0aa08f774367799e1a64cd4c75bbeeba76a4f
+export CLIENT_COMMIT=2bbd5ee524175a8ed792c99084973b5618a9c45e
 export FFZ_VERSION=5.1.40
-export ADDONS_COMMIT=ac4fbdc2cb9bdf0e31c58f237fabf938256d2446
-export FFZ_BUILD=1
-export LATEST_MESSAGE="Fix 7TV overlays across split chat text"
+export ADDONS_COMMIT=51ffb7ce5411448cf31c5edab910827ccd60f3f1
+export FFZ_BUILD=2
+export LATEST_MESSAGE="Rename the Nightly extension to ReYohoho Twitch Emotes (FFZ)"

@@ -1,10 +1,10 @@
 {
 	"manifest_version": 3,
-	"name": "Reyohoho Twitch Extension(Nightly)",
-	"short_name": "RTE_Nightly",
+	"name": "ReYohoho Twitch Emotes (FFZ)",
+	"short_name": "RTE-FFZ",
 	"version": "__DEV__",
 
-	"description": "",
+	"description": "RTE-FFZ — тестовая версия ReYohoho Twitch Emotes на базе FrankerFaceZ. Добавляет смайлы 7TV, BTTV и FFZ, настройки чата и плеера.",
 
 	"icons": {
 		"128": "icon128.png",
