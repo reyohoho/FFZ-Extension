@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=c7c083d7a592eced92c156b245b08b19871d78f3
+export CLIENT_COMMIT=44b0aa08f774367799e1a64cd4c75bbeeba76a4f
 export FFZ_VERSION=5.1.40
 export ADDONS_COMMIT=ac4fbdc2cb9bdf0e31c58f237fabf938256d2446
-export FFZ_BUILD=0
-export LATEST_MESSAGE="Fix slash command suggestions and chat input scrolling and preview kappalol.com links"
+export FFZ_BUILD=1
+export LATEST_MESSAGE="Fix 7TV overlays across split chat text"
