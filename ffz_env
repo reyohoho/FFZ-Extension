@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=2bbd5ee524175a8ed792c99084973b5618a9c45e
+export CLIENT_COMMIT=b55c830a10f3fe155495f9b4d16379a9ee01af2b
 export FFZ_VERSION=5.1.40
 export ADDONS_COMMIT=51ffb7ce5411448cf31c5edab910827ccd60f3f1
-export FFZ_BUILD=2
-export LATEST_MESSAGE="Rename the Nightly extension to ReYohoho Twitch Emotes (FFZ)"
+export FFZ_BUILD=3
+export LATEST_MESSAGE="Show RTE subscription status and end date in settings"
