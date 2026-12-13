@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=b55c830a10f3fe155495f9b4d16379a9ee01af2b
+export CLIENT_COMMIT=71be4af0bf09e93b1ba4a5bc8a3c9c41b5e3f95f
 export FFZ_VERSION=5.1.40
-export ADDONS_COMMIT=51ffb7ce5411448cf31c5edab910827ccd60f3f1
-export FFZ_BUILD=3
-export LATEST_MESSAGE="Show RTE subscription status and end date in settings"
+export ADDONS_COMMIT=dfab56de3ca74cd461a082b0128825533bd11138
+export FFZ_BUILD=4
+export LATEST_MESSAGE="Add multi-platform favorites and Twitch sidebar previews, including Knock cards"
