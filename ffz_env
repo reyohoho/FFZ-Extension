@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=71be4af0bf09e93b1ba4a5bc8a3c9c41b5e3f95f
+export CLIENT_COMMIT=95124ea2e11274b0a38a34ab66fa4fb999ed2d58
 export FFZ_VERSION=5.1.40
-export ADDONS_COMMIT=dfab56de3ca74cd461a082b0128825533bd11138
+export ADDONS_COMMIT=d0d14202d6bc9100bb4ecb9632346d059e86509a
 export FFZ_BUILD=4
 export LATEST_MESSAGE="Add multi-platform favorites and Twitch sidebar previews, including Knock cards"
