@@ -1,5 +1,5 @@
-export CLIENT_COMMIT=95124ea2e11274b0a38a34ab66fa4fb999ed2d58
+export CLIENT_COMMIT=3e7b0a17a9700aa95df52fba266bf8f3ec15f39d
 export FFZ_VERSION=5.1.40
-export ADDONS_COMMIT=d0d14202d6bc9100bb4ecb9632346d059e86509a
-export FFZ_BUILD=4
-export LATEST_MESSAGE="Add multi-platform favorites and Twitch sidebar previews, including Knock cards"
+export ADDONS_COMMIT=f4232952094185283b6d1d08f56724b7f00ac6b3
+export FFZ_BUILD=5
+export LATEST_MESSAGE="Choose a holiday tree or the classic RTE badge through January 14"
